@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b93b5a">
+  <title>Happy Birthday, MoM!</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <header class="hero gift-page active-page" id="cover" data-page="0">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#cover">For <span>MOM</span></a>
+      <button class="music-button" id="musicButton" type="button" aria-label="Play birthday music" aria-pressed="false">
+        <span class="music-icon">♪</span>
+        <span class="music-label">Play music</span>
+      </button>
+    </nav>
+
+    <div class="heart-rain" aria-hidden="true">
+      <span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+    </div>
+
+    <div class="gift-cover">
+      <p class="eyebrow">A little gift for you</p>
+      <h1>Happy Birthday,<br><em>Dearest MOM</em></h1>
+      <div class="gift-box" aria-hidden="true">
+        <div class="gift-lid"><span></span></div>
+        <div class="gift-body"><span>♥</span></div>
+      </div>
+      <button class="primary-button open-gift" type="button" data-next="1">Open your gift <span>→</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="memories section gift-page" id="memories" data-page="1">
+      <div class="section-heading">
+        <p class="eyebrow dark">Our favorite moments</p>
+        <h2>A lifetime of <em>beautiful memories</em></h2>
+      </div>
+
+      <div class="gallery">
+        <article class="photo-card photo-large">
+          <div class="photo-placeholder">
+            <img src="assets/photos/photo4.jpeg" alt="Memory 1" class="is-loaded" data-preview>
+            <div class="placeholder-content is-hidden"><span>♡</span><p>Add your favorite photo</p></div>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-placeholder">
+            <img src="assets/photos/photo2.jpeg" alt="Memory 2" class="is-loaded" data-preview>
+            <div class="placeholder-content is-hidden"><span>✿</span><p>Your beautiful smile</p></div>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-placeholder">
+            <img src="assets/photos/photo3.jpeg" alt="Memory 3" class="is-loaded" data-preview>
+            <div class="placeholder-content is-hidden"><span>★</span><p>A moment to treasure</p></div>
+          </div>
+        </article>
+
+        <article class="photo-card photo-wide">
+          <div class="photo-placeholder">
+            <img src="assets/photos/photo1.jpeg" alt="Memory 4" class="is-loaded" data-preview>
+            <div class="placeholder-content is-hidden"><span>☀</span><p>Our happiest days</p></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="page-actions">
+        <button class="page-button previous-button" type="button" data-next="0">← Back</button>
+        <button class="page-button" type="button" data-next="2">Read your letter →</button>
+      </div>
+    </section>
+
+    <section class="letter-section section gift-page" id="letter" data-page="2">
+      <div class="letter-wrap">
+        <div class="letter-heading">
+          <p class="eyebrow dark">A note from my heart</p>
+          <h2>Dear MOM</h2>
+          <div class="heart-mark">♥</div>
+        </div>
+        <div class="letter-content">
+          <p>Thank you for every sacrifice, every hug, every lesson, and every moment of love you have given me. You make our family feel safe, joyful, and complete.</p>
+          <p>May this year bring you as much happiness as you bring to everyone around you. You deserve the sweetest moments, peaceful days, and every dream coming true.</p>
+          <p>Today and always, I celebrate you—not only for being my mother, but for being the extraordinary person you are.</p>
+          <p class="signature">With all my love,<br><em>Always yours</em></p>
+        </div>
+      </div>
+      <div class="page-actions letter-actions">
+        <button class="page-button previous-button" type="button" data-next="1">← Back to photos</button>
+        <button class="primary-button celebrate-button" id="celebrateButton" type="button">Celebrate <span>♥</span></button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="page-dots" aria-label="Gift pages">
+    <button type="button" data-next="0" class="active" aria-label="Gift cover"></button>
+    <button type="button" data-next="1" aria-label="Photos"></button>
+    <button type="button" data-next="2" aria-label="Letter"></button>
+  </nav>
+  <script src="script.js"></script>
+</body>
+</html>
